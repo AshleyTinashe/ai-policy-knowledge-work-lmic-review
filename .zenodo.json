@@ -1,0 +1,13 @@
+{
+  "title": "Code and data for: AI for policy knowledge work in public administrations of low- and middle-income countries: A scoping review and research agenda",
+  "upload_type": "software",
+  "description": "Python notebooks, scripts and data used to screen records, chart the 23 included studies and produce the figures and supplementary tables for the scoping review 'AI for policy knowledge work in public administrations of low- and middle-income countries: A scoping review and research agenda' (Chikunichawa, Ray and Fourie). Code is released under the MIT licence; data files are released under CC BY 4.0.",
+  "creators": [
+    {"name": "Chikunichawa, Tinashe A."},
+    {"name": "Ray, Isabel F."},
+    {"name": "Fourie, Willem"}
+  ],
+  "license": "MIT",
+  "keywords": ["artificial intelligence", "policy knowledge work", "public administration", "low- and middle-income countries", "scoping review", "policy analytical capacity"],
+  "access_right": "open"
+}
